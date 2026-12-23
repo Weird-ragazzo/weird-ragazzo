@@ -9,7 +9,7 @@
 
 ---
 
-## ⌁ About me
+## 👤 About me
 
 I'm a final-year engineering student building AI applications with a focus on retrieval, evaluation, API design, and reliable execution. I enjoy turning experiments into usable software, and I'm developing my cloud and deployment skills.
 
@@ -52,7 +52,7 @@ I'm a final-year engineering student building AI applications with a focus on re
 
 ## ◇ Engineering results
 
-<img src="profile-results.svg" width="100%" alt="QueryPilot: 72.2% exact-result accuracy (13/18); RAGLab: 87.5% Recall at 5 (development sweep); QueryPilot: zero forbidden database operations executed during adversarial evaluation." />
+<img src="profile-results.svg" width="100%" alt="QueryPilot: 72.2% exact-result accuracy (13/18); RAGLab: 87.5% Recall at 5 (development sweep)." />
 
 <sub>Measured on the documented project benchmarks. RAGLab's result is development-set retrieval recall, not held-out or answer accuracy. See the repositories for methodology and limitations.</sub>
 

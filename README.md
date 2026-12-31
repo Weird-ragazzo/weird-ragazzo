@@ -50,6 +50,20 @@ I'm a final-year engineering student building AI applications with a focus on re
 
 **Also exploring:** [Student Social Media Addiction Predictor](https://github.com/Weird-ragazzo/Student-Social-Media-Addiction-Predict-App) · [TalkBot](https://github.com/Weird-ragazzo/TalkBot-Simple-Voice-Assistant)
 
+## ⑂ Open-source contributions
+
+<table width="100%">
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5487">DevTrack / Project Tutor — PR #5487 ↗</a></h3>
+<a href="https://github.com/Priyanshu-byte-coder/devtrack/pull/5487"><img src="https://img.shields.io/badge/PR_%235487-MERGED-8250df?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="PR #5487 merged" /></a>
+<p>Fixed a README retrieval bug that excluded relevant passages in long single-section or headingless documents. Reused the existing BM25 ranking and passage-selection logic while preserving the context budget.</p>
+<p><b>16 regression tests</b> · <b>2 offline evaluation fixtures</b> · <b>13 checks passed</b></p>
+<p><code>TypeScript</code> <code>BM25</code> <code>Vitest</code> · <a href="https://github.com/Priyanshu-byte-coder/devtrack/issues/5482">Issue #5482</a> · Merged Dec 30, 2026</p>
+</td>
+</tr>
+</table>
+
 ## ◇ Engineering results
 
 <img src="https://github.com/Weird-ragazzo/weird-ragazzo/raw/refs/heads/main/profile-results.svg" width="100%" alt="QueryPilot: 72.2% exact-result accuracy (13/18); RAGLab: 87.5% Recall at 5 (development sweep)." />
